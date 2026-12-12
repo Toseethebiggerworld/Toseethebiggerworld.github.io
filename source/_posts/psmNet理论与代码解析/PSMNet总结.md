@@ -1,6 +1,14 @@
 ---
-title: PSM Net总结
+
+---
+---
+title: PSMNet总结
 date: 2026-12-12 00:00:00
+permalink: /2026/12/12/PSMNet总结/
+tags:
+  - 学习笔记 立体匹配
+categories:
+  - 技术
 ---
 
 # 1写在前面的话
