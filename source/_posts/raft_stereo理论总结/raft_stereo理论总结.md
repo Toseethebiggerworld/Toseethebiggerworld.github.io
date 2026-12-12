@@ -1,6 +1,7 @@
 ---
 title: raft stereo 理论总结
 date: 2026-10-31 12:00:00
+permalink: /2026/10/31/raft_stereo理论总结/
 tags:
   - 学习笔记 立体匹配
 categories:
@@ -69,6 +70,9 @@ $$
 4. **最终融合**：$z_t$ 作为“平衡杠杆”，一头拉着旧状态 $h_{t-1}$，另一头拉着候选状态 $\tilde{h}_t$，加权相加，输出 $h_t$。
 
 ---
+分别是raft和raft stereo的架构图：
+![](./raft.png)
+![](./raft_stereo.png)
 ## raft 光流原理
 给定两张照片$I_1,I_2$,对于$I_1$中的任意像素$(u,v)$，我们获取其位移场$f^1,f^2$,得到其在$I_2$中的对应坐标$\left(u^{\prime}, v^{\prime}\right)=\left(u+f^1(u), v+f^2(v)\right)$ in $I_2$。其中位移场$f^1,f^2$被称为光流。
 如图1所示，raft方法可以分为三个阶段：（1）特征提取，（2）计算视觉相似性，（3）迭代更新光流。

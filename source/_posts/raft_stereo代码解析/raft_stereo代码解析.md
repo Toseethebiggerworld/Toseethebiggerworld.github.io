@@ -1,6 +1,7 @@
 ---
 title: raft stereo代码解析
 date: 2026-10-31 12:00:00
+permalink: /2026/10/31/raft_stereo代码解析/
 tags:
   - 学习笔记 立体匹配
 categories:
